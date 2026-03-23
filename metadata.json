@@ -1,0 +1,5 @@
+{
+  "name": "VidCollab",
+  "description": "A video collection and transcription project management system with role-based access for Admins, QCs, and Users.",
+  "requestFramePermissions": []
+}
